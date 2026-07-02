@@ -1,0 +1,24 @@
+{
+  "name": "hermes-restore",
+  "version": "1.0.0",
+  "description": "Restaurador autónomo de backups de Hermes Agent — 0 dependencias, portable, sin necesidad de Hermes",
+  "main": "src/index.js",
+  "bin": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "build:win": "npx pkg . --targets node18-win-x64 --output dist/hermes-restore.exe",
+    "build:linux": "npx pkg . --targets node18-linux-x64 --output dist/hermes-restore-linux",
+    "build:mac": "npx pkg . --targets node18-macos-x64 --output dist/hermes-restore-macos"
+  },
+  "pkg": {
+    "assets": [
+      "src/**/*"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jodedore/hermes-restore"
+  },
+  "keywords": ["hermes", "backup", "restore", "hermes-agent", "portable"],
+  "license": "MIT"
+}

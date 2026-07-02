@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Build output — el .exe se distribuye como release, no en el repo
+dist/
+*.exe
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
